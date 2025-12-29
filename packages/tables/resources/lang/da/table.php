@@ -6,9 +6,39 @@ return [
 
         'heading' => 'Kolonner',
 
+        'actions' => [
+
+            'apply' => [
+                'label' => 'Anvend kolonner',
+            ],
+
+            'reset' => [
+                'label' => 'Nulstil',
+            ],
+
+        ],
+
     ],
 
     'columns' => [
+
+        'actions' => [
+            'label' => 'Action|Actions',
+        ],
+
+        'select' => [
+
+            'loading_message' => 'Loading...',
+
+            'no_search_results_message' => 'No options match your search.',
+
+            'placeholder' => 'Select an option',
+
+            'searching_message' => 'Searching...',
+
+            'search_prompt' => 'Start typing to search...',
+
+        ],
 
         'text' => [
 
@@ -134,7 +164,13 @@ return [
         ],
 
         'select' => [
+
             'placeholder' => 'Alle',
+
+            'relationship' => [
+                'empty_option_label' => 'Ingen',
+            ],
+
         ],
 
         'trashed' => [
